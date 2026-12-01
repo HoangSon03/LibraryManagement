@@ -1,0 +1,42 @@
+export const books = [
+  {
+    id: 1,
+    title: 'Clean Code',
+    author: 'Robert C. Martin',
+    category: 'Programming',
+    quantity: 10,
+    publishedYear: 2008,
+  },
+  {
+    id: 2,
+    title: 'The Pragmatic Programmer',
+    author: 'David Thomas',
+    category: 'Programming',
+    quantity: 7,
+    publishedYear: 1999,
+  },
+  {
+    id: 3,
+    title: 'Atomic Habits',
+    author: 'James Clear',
+    category: 'Business',
+    quantity: 15,
+    publishedYear: 2018,
+  },
+  {
+    id: 4,
+    title: 'The Great Gatsby',
+    author: 'F. Scott Fitzgerald',
+    category: 'Fiction',
+    quantity: 8,
+    publishedYear: 1925,
+  },
+  {
+    id: 5,
+    title: 'A Brief History of Time',
+    author: 'Stephen Hawking',
+    category: 'Science',
+    quantity: 5,
+    publishedYear: 1988,
+  },
+]
